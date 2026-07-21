@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  background-color: #15171c;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  color: #c9ccd3;
+}
+
+::selection {
+  background: rgba(232, 163, 61, 0.35);
+}
+
+/* Visible keyboard focus ring everywhere, per accessibility requirement (WCAG AA) */
+:focus-visible {
+  outline: 2px solid #e8a33d;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.font-display {
+  font-family: "Fraunces", serif;
+}
+
+.font-mono {
+  font-family: "IBM Plex Mono", monospace;
+}
+
+/* Level-meter bars used for sub-score visualization (signature element) */
+.meter-track {
+  background: #2a2e37;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.meter-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 500ms ease;
+}
